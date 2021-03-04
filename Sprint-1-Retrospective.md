@@ -1,6 +1,6 @@
 # Sprint 1 Retrospective
 
-Sprint 1 Retrospective: 18th February, 2021
+Date: 18th February 2021
 
 Success: We successfully managed to display a live demo with login, create an account, forget the password, and password reset page. We have shown a test case database that we are planning to implement in the project to store the information we needed. We also have displayed a firebase coding that will be implemented later on to the project that would authenticate the user’s email and password reset.
 
