@@ -10,5 +10,5 @@ For this meeting, all the team members went over the part he/she worked on and d
 * Visshrutha would be working on the verification email sent to the Wayne state university email when the user creates a new account.
 * Santhra will be implementing the HTML pages to the project.
 
-We are planning to meet on a day after February 16th, 2021. We will discuss Assignment 3.
+We are planning to meet on a day after February 18th, 2021. We will discuss Assignment 3.
 
