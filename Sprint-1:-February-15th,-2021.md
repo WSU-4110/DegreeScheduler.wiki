@@ -1,6 +1,7 @@
 # Scrum Meeting Report 2
 
 Previously we discussed the layout of the live demo and distributed each part we are working on to create a live demo.
+
 For this meeting, all the team members went over the part he/she worked on and discussed the functionalities of each Android UI. We went over how to login to the android studio with your GitHub login and commit changes. We also faced an issue with themes overlapping when Ryan and Santhra combined their projects. We worked together to fix that issue, and finally, we dispersed. Individual tasked was assigned to each team member in the following manner:
 
 * Ryan would be assisting Kasseem in transferring the username and password to the database.
